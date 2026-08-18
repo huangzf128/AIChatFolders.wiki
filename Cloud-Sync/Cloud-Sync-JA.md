@@ -1,6 +1,6 @@
 # クラウド同期 (Cloud Sync)
 
-*言語切り替え: [English](Cloud-Sync/EN) · [中文](Cloud-Sync/ZH) · **日本語***
+*言語切り替え: [English](Cloud-Sync-EN) · [中文](Cloud-Sync-/ZH) · **日本語***
 
 > フォルダと保存済みチャットを、このデバイスだけでなくブラウザ自体のサインイン同期(`chrome.storage.sync`)にも保存できるオプション機能です。設定ページの1つのスイッチで切り替えます。**デフォルトはオフ**です。
 

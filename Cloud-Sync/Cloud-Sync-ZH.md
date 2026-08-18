@@ -1,6 +1,6 @@
 # 云同步 (Cloud Sync)
 
-*语言切换: [English](Cloud-Sync/EN) · **中文** · [日本語](Cloud-Sync/JA)*
+*语言切换: [English](Cloud-Sync-EN) · **中文** · [日本語](Cloud-Sync-JA)*
 
 > 可选功能:将文件夹和已保存的聊天记录存到浏览器自带的登录同步(`chrome.storage.sync`)里,而不只是存在这一台设备上。由设置页里的一个开关控制,**默认关闭**。
 

@@ -1,6 +1,6 @@
 # Cloud Sync
 
-*Languages: **English** · [中文](Cloud-Sync/ZH) · [日本語](Cloud-Sync/JA)*
+*Languages: **English** · [中文](Cloud-Sync-ZH) · [日本語](Cloud-Sync-JA)*
 
 > Optionally store your folders and saved chats in your browser's own sign-in sync (`chrome.storage.sync`) instead of only on this one device — controlled by a single switch on the options page. **Off by default.**
 

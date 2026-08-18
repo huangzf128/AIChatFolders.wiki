@@ -7,6 +7,7 @@ Welcome! This wiki has in-depth documentation that goes beyond the [README](http
 | Topic | 🇺🇸 English | 🇨🇳 中文 | 🇯🇵 日本語 |
 |---|---|---|---|
 | Cloud Sync | [Cloud Sync](Cloud-Sync-EN) | [云同步](Cloud-Sync-ZH) | [クラウド同期](Cloud-Sync-JA) |
+| Data Storage | [Data Storage](Storage-EN) | [数据存储](Storage-ZH) | [データストレージ](Storage-JA) |
 
 More topics will be added here over time — see the sidebar for the full list of pages. Each topic lives in its own folder (`Topic-Name/Topic-Name-EN.md`, `Topic-Name/Topic-Name-ZH.md`, `Topic-Name/Topic-Name-JA.md`).
 

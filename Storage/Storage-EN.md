@@ -17,10 +17,17 @@ The extension offers two storage modes: **Local Mode** and **Cloud Mode**.
 | **Capacity Limit** | Ample space (usually 10MB+), fits large scale data | Limited by browser sync quotas (~100KB total) |
 | **Activation** | Default mode | Enable manually in Settings |
 
-## 3. Two Independent Storage Systems
+## 3. Which mode should I use?
+
+Local Mode — Recommended if you mainly use AIChatFolders on one device. Your folder data is stored locally in your browser.  
+Cloud Mode — Recommended if you use AIChatFolders on multiple devices and want your folders to be available across them.
+
+You can switch between the two modes at any time. However, switching modes does not automatically migrate or merge your existing data.
+
+## 4. Two Independent Storage Systems
 - **Isolated Spaces**: Local Mode and Cloud Mode operate in **completely independent** storage spaces.
 - **No Automatic Migration**: Switching between Local Mode and Cloud Mode does **not** automatically merge or migrate existing folders.
 - **Safe Switching**: Disabling Cloud Sync instantly reverts to Local Mode, preserving all previously created local folders intact.
 
-## 4. Common Settings
+## 5. Common Settings
 To maintain a consistent experience across devices, common preferences (such as enabled AI platforms, native action sync toggles, and Cloud Sync state) are stored in `chrome.storage.sync`. Your settings preferences automatically sync across devices regardless of the active storage mode.
